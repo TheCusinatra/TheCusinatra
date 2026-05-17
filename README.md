@@ -67,21 +67,21 @@ I'm a **student** building towards CS at a top university. My focus areas are **
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ВАШ_USERNAME&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TheCusinatra&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=ВАШ_USERNAME&theme=github-dark-blue&hide_border=true)
-
-</div>
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ВАШ_USERNAME&theme=github-compact&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+![GitHub Streak](https://streak-stats.demolab.com?user=TheCusinatra&theme=github-dark-blue&hide_border=true)
 
 </div>
 
 <div align="center">
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=ВАШ_USERNAME&theme=darkhub&no-frame=true&column=7&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=TheCusinatra&theme=github-compact&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+<div align="center">
+
+[![Trophies](https://github-profile-trophy.vercel.app/?username=TheCusinatra&theme=darkhub&no-frame=true&column=7&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -120,7 +120,7 @@ I'm a **student** building towards CS at a top university. My focus areas are **
 > Open to collaborations, CTF teams, and research opportunities.
 
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@ВАШ_КАНАЛ)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ВАШ_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TheCusinatra)
 
 ---
 
