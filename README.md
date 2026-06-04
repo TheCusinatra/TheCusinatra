@@ -1,7 +1,6 @@
 # 👋 Hi, I'm Nikita
 
 [![Goal: MIT CS](https://img.shields.io/badge/Goal-MIT%20CS%20%E2%80%94%20Class%20of%202030-A31F34?style=flat-square)](https://mit.edu)
-![Student](https://img.shields.io/badge/Student-8th%20Grade-6e40c9?style=flat-square)
 ![Location](https://img.shields.io/badge/Location-Russia-555?style=flat-square)
 
 ```
